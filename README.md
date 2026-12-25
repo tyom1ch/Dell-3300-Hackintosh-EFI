@@ -31,7 +31,7 @@ EFI для ноутбука **Dell Latitude 3300** (PCI subsystem `1028:08BC`). 
 
 ### Не проверено
 
-Камера, микрофон, кнопки яркости, Ethernet с кабелем, HDMI, картридер, AirDrop и другие функции Continuity. Карта USB-портов сделана под этот ноутбук, проверь все разъёмы.
+Ethernet с кабелем, HDMI, картридер, AirDrop и другие функции Continuity. Карта USB-портов сделана под этот ноутбук, проверь все разъёмы.
 
 ### Обязательно перед установкой
 
@@ -89,7 +89,7 @@ EFI for a **Dell Dell Latitude 3300** laptop (PCI subsystem `1028:08BC`). Tested
 
 ### Not tested
 
-Camera, microphone, brightness keys, Ethernet with a cable, HDMI, card reader, AirDrop and other Continuity features. The USB map was made for this laptop, so check every port.
+Ethernet with a cable, HDMI, card reader, AirDrop and other Continuity features. The USB map was made for this laptop, so check every port.
 
 ### Before you install
 
