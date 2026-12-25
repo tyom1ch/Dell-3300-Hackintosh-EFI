@@ -4,7 +4,7 @@
 
 ## Русский
 
-EFI для ноутбука **Dell [ВПИШИ ТОЧНУЮ МОДЕЛЬ]** (PCI subsystem `1028:08BC`). Проверено на macOS Sequoia 15.8.5 на одном ноутбуке.
+EFI для ноутбука **Dell Latitude 3300** (PCI subsystem `1028:08BC`). Проверено на macOS Sequoia 15.8.5 на одном ноутбуке.
 
 > ⚠️ Подходит только для такого же железа. На другой модели может не загрузиться. Сначала пробуй с флешки и сделай резервную копию данных. Всё на свой риск.
 
@@ -62,7 +62,7 @@ sudo pmset -a hibernatemode 0 standby 0 powernap 0 proximitywake 0 tcpkeepalive 
 
 ## English
 
-EFI for a **Dell [EXACT MODEL HERE]** laptop (PCI subsystem `1028:08BC`). Tested with macOS Sequoia 15.8.5 on a single machine.
+EFI for a **Dell Dell Latitude 3300** laptop (PCI subsystem `1028:08BC`). Tested with macOS Sequoia 15.8.5 on a single machine.
 
 > ⚠️ For identical hardware only. It may not boot on other models. Test from a USB drive first and back up your data. Use at your own risk.
 
